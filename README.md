@@ -104,7 +104,15 @@ SQL_SERVER_PASS=tu_password
 
 ## 📸 Screenshots
 
-<img width="1874" height="832" alt="image" src="https://github.com/user-attachments/assets/018d30be-624e-43a8-b31a-381c2a761e91" />
+<img width="1874" height="832" alt="Captura de pantalla 2026-06-03 021549" src="https://github.com/user-attachments/assets/046b1bdf-6cbf-4e11-af85-a93a4e16d5b4" />
+
+<img width="1830" height="813" alt="Captura de pantalla 2026-06-03 021426" src="https://github.com/user-attachments/assets/5bd9824f-b3d9-49f5-8636-d196a8172208" />
+
+<img width="1870" height="817" alt="Captura de pantalla 2026-06-03 021447" src="https://github.com/user-attachments/assets/2b040fdc-1b64-4e70-8f53-b0ad7bfb9dcf" />
+
+<img width="1709" height="818" alt="Captura de pantalla 2026-06-03 021519" src="https://github.com/user-attachments/assets/a2e7aabd-3623-41f5-9933-a40a9fb84a98" />
+
+<img width="1883" height="826" alt="Captura de pantalla 2026-06-03 021531" src="https://github.com/user-attachments/assets/73c604b5-2d2e-4ddb-b24f-eaf5168ff00a" />
 
 
 ## 📝 Licencia
