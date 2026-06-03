@@ -1,0 +1,9 @@
+streamlit
+panda
+plotly
+groq
+openai
+python-dotenv
+sqlalchemy
+faker
+numpy

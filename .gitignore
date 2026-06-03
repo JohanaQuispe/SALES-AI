@@ -1,0 +1,30 @@
+# Entorno virtual - NUNCA subir
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno (contiene API keys)
+.env
+
+# Base de datos (se regenera con seed_data.py)
+data/*.db
+data/*.sqlite
+data/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
